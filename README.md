@@ -7,8 +7,8 @@ Een persoonlijke todo lijst app die elke ochtend om 8:00 een overzicht stuurt vi
 - ✅ Taken toevoegen met onderwerp en vervaldatum
 - 📧 Automatische dagelijkse e-mail notificaties om 8:00
 - 🎯 Taken sorteren: Achterstallig, Vandaag, Binnenkort
-- ✔️ Taken afvinken en verwijderen
-- 💾 Opslag in geheugen (upgrade naar database mogelijk)
+- ✔️ Taken afvinken en verwijderen.
+- 💾 Opslag in geheugen (upgrade naar database .mogelijk)
 
 ## 🛠️ Technologie
 
